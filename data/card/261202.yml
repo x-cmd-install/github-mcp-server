@@ -1,0 +1,156 @@
+about:
+  description: "GitHub's official MCP Server"
+  license: MIT
+  homepage: 
+  head: 9b7b200
+  archived: false
+  latestVersion: "v2.3.0"
+  latestRelease: "v2.3.0"
+  latestPrerelease: "v0.26.0-rc.3"
+  collectedAt: 2026-12-02T21:58:16Z
+timeline:
+  created: 2025-03-04
+  lastCommit: 2026-12-01
+  lastVersion: 2026-11-24
+  lastRelease: 2026-11-24
+  lastPrerelease: 2025-12-17
+popularity:
+  star: 34922
+  watcher: 417
+  fork: 5463
+  release: 89
+  contributor: 391
+  pullRequest: 1985
+  issue: 1240
+language:
+  Go: 5489638
+  TypeScript: 164539
+  Shell: 30497
+  HTML: 5621
+  CSS: 2679
+  Dockerfile: 2267
+  JavaScript: 400
+totalBytes: 5695641
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 3
+    mergedPR: 35
+    openPR: 77
+    closedIssue: 27
+    openIssue: 68
+    commit: 41
+  last60d:
+    since: 2026-10-03
+    release: 7
+    mergedPR: 62
+    openPR: 103
+    closedIssue: 61
+    openIssue: 115
+    commit: 78
+  last90d:
+    since: 2026-09-03
+    release: 12
+    mergedPR: 95
+    openPR: 128
+    closedIssue: 76
+    openIssue: 135
+    commit: 97
+  last180d:
+    since: 2026-06-05
+    release: 23
+    mergedPR: 256
+    openPR: 181
+    closedIssue: 181
+    openIssue: 178
+    commit: 319
+  last360d:
+    since: 2025-12-07
+    release: 53
+    mergedPR: 575
+    openPR: 236
+    closedIssue: 410
+    openIssue: 235
+    commit: 749
+  last720d:
+    since: 2024-12-12
+    release: 89
+    mergedPR: 1009
+    openPR: 244
+    closedIssue: 981
+    openIssue: 259
+    commit: 1245
+total:
+  release: 89
+  mergedPR: 1010
+  openPR: 245
+  closedIssue: 981
+  openIssue: 259
+  commit: 1245
+---
+path: /home/runner/.x-repo/github.com/github/github-mcp-server
+collectedAt: 2026-12-02T21:58:21Z
+loc:
+  Go:
+    code: 132608
+    comments: 7743
+    blanks: 13045
+    files: 342
+  Tsx:
+    code: 4119
+    comments: 113
+    blanks: 287
+    files: 7
+  Json:
+    code: 3444
+    comments: 0
+    blanks: 0
+    files: 8
+  Bash:
+    code: 598
+    comments: 179
+    blanks: 161
+    files: 11
+  TypeScript:
+    code: 257
+    comments: 45
+    blanks: 27
+    files: 6
+  Css:
+    code: 127
+    comments: 0
+    blanks: 21
+    files: 1
+  Html:
+    code: 95
+    comments: 2
+    blanks: 0
+    files: 7
+  Dockerfile:
+    code: 29
+    comments: 14
+    blanks: 9
+    files: 1
+  JavaScript:
+    code: 6
+    comments: 5
+    blanks: 3
+    files: 1
+  Markdown:
+    code: 0
+    comments: 6682
+    blanks: 2119
+    files: 64
+  Text:
+    code: 0
+    comments: 431
+    blanks: 56
+    files: 5
+total:
+  code: 142721
+  comments: 15236
+  blanks: 15739
+  files: 453
+---
+
+---
