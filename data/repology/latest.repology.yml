@@ -1,3 +1,14 @@
+- repo: nix_stable_25_05
+  srcname: github-mcp-server
+  visiblename: github-mcp-server
+  version: 0.3.0
+  origversion: null
+  status: outdated
+  summary: GitHub's official MCP Server
+  maintainers:
+    - pol.dellaiera@protonmail.com
+  licenses:
+    - MIT
 - repo: alt_p11
   srcname: github-mcp-server
   binnames:
@@ -32,9 +43,9 @@
   srcname: github-mcp-server
   binname: github-mcp-server
   visiblename: github-mcp-server
-  version: 2.1.0
-  origversion: 2.1.0-1
-  status: outdated
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: newest
   summary: GitHub's official MCP server which connects AI tools directly to GitHub's platform
   maintainers:
     - vitaliikuzhdin@aur
@@ -44,9 +55,9 @@
   srcname: github-mcp-server-bin
   binname: github-mcp-server-bin
   visiblename: github-mcp-server-bin
-  version: 2.2.0
-  origversion: 2.2.0-1
-  status: outdated
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: newest
   summary: GitHub's official MCP server which connects AI tools directly to GitHub's platform
   maintainers:
     - vitaliikuzhdin@aur
@@ -56,9 +67,9 @@
 - repo: chocolatey
   binname: github-mcp-server
   visiblename: GitHub MCP Server
-  version: 2.2.0
+  version: 2.3.0
   origversion: null
-  status: outdated
+  status: newest
   summary: GitHub's official MCP Server
 - repo: homebrew
   srcname: github-mcp-server
@@ -89,17 +100,6 @@
     - MIT
   categories:
     - devel
-- repo: nix_stable_25_05
-  srcname: github-mcp-server
-  visiblename: github-mcp-server
-  version: 0.3.0
-  origversion: null
-  status: outdated
-  summary: GitHub's official MCP Server
-  maintainers:
-    - pol.dellaiera@protonmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: github-mcp-server
   visiblename: github-mcp-server
@@ -115,6 +115,17 @@
   srcname: github-mcp-server
   visiblename: github-mcp-server
   version: 1.1.2
+  origversion: null
+  status: outdated
+  summary: GitHub's official MCP Server
+  maintainers:
+    - ido.samuelson@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: github-mcp-server
+  visiblename: github-mcp-server
+  version: 1.14.0
   origversion: null
   status: outdated
   summary: GitHub's official MCP Server
@@ -145,9 +156,9 @@
     - github-mcp-server-zsh-completion
     - github-mcp-server-fish-completion
   visiblename: github-mcp-server
-  version: 2.2.0
-  origversion: 2.2.0-1.1
-  status: outdated
+  version: 2.3.0
+  origversion: 2.3.0-1.1
+  status: newest
   summary: Model Context Protocol server for GitHub
   licenses:
     - MIT
