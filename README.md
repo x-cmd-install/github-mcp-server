@@ -32,27 +32,27 @@ Total: **143,499** lines of code across **380** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.3.0` (2026-11-24)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 35,315 · **Forks**: 5,561 · **Open issues**: 1,268 · **Contributors**: 397
+- **Stars**: 35,334 · **Forks**: 5,566 · **Open issues**: 1,269 · **Contributors**: 397
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 1020 · **Open PRs**: 261 · **Closed issues**: 1007 · **Open issues**: 261 · **Commits**: 1255
+- **Releases**: 89 · **Merged PRs**: 1021 · **Open PRs**: 259 · **Closed issues**: 1007 · **Open issues**: 262 · **Commits**: 1256
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 32 | 67 | 23 | 47 | 25 |
-| last60d | 2026-10-17 | 4 | 56 | 109 | 54 | 99 | 64 |
-| 90d | 2026-09-17 | 9 | 100 | 132 | 86 | 129 | 102 |
-| last180d | 2026-06-19 | 20 | 245 | 179 | 182 | 177 | 303 |
-| 360d | 2025-12-21 | 44 | 533 | 247 | 412 | 239 | 694 |
-| last720d | 2024-12-26 | 89 | 1019 | 260 | 1007 | 261 | 1255 |
+| 30d | 2026-11-17 | 1 | 33 | 65 | 22 | 46 | 26 |
+| last60d | 2026-10-18 | 4 | 57 | 107 | 54 | 99 | 65 |
+| 90d | 2026-09-18 | 9 | 101 | 128 | 86 | 130 | 103 |
+| last180d | 2026-06-20 | 20 | 245 | 177 | 181 | 178 | 304 |
+| 360d | 2025-12-22 | 44 | 527 | 245 | 410 | 240 | 695 |
+| last720d | 2024-12-27 | 89 | 1020 | 258 | 1007 | 262 | 1256 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for github-mcp-server lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:43:31Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:40:33Z._
