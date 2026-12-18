@@ -14,11 +14,11 @@ x install github-mcp-server
 
 ## 代码洞察
 
-合计: **143,499** 行代码（覆盖前 5 种语言、共 **380** 个文件）。
+合计: **144,243** 行代码（覆盖前 5 种语言、共 **384** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 134,728 | 7,756 | 13,165 | 347 |
+| Go | 135,472 | 7,798 | 13,227 | 351 |
 | Tsx | 4,148 | 114 | 290 | 7 |
 | Json | 3,444 | 0 | 0 | 8 |
 | Bash | 598 | 179 | 161 | 11 |
@@ -31,42 +31,52 @@ x install github-mcp-server
 
 ## 发布
 
-- **最新版本**: `v2.3.0` (2026-11-24)
+- **最新版本**: `v2.4.1` (2026-12-17)
 - **最近提交**: 2026-12-17
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 35,334 · **Fork**: 5,566 · **开放 issue**: 1,269 · **贡献者**: 397
+- **Star**: 35,354 · **Fork**: 5,574 · **开放 issue**: 1,271 · **贡献者**: 397
 
 ## 累计统计
 
-- **发布数**: 89 · **已合并 PR**: 1021 · **开放 PR**: 259 · **已关闭 issue**: 1007 · **开放 issue**: 262 · **提交数**: 1256
+- **发布数**: 90 · **已合并 PR**: 1023 · **开放 PR**: 264 · **已关闭 issue**: 1008 · **开放 issue**: 263 · **提交数**: 1258
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 33 | 65 | 22 | 46 | 26 |
-| last60d | 2026-10-18 | 4 | 57 | 107 | 54 | 99 | 65 |
-| 90d | 2026-09-18 | 9 | 101 | 128 | 86 | 130 | 103 |
-| last180d | 2026-06-20 | 20 | 245 | 177 | 181 | 178 | 304 |
-| 360d | 2025-12-22 | 44 | 527 | 245 | 410 | 240 | 695 |
-| last720d | 2024-12-27 | 89 | 1020 | 258 | 1007 | 262 | 1256 |
+| 30d | 2026-11-18 | 2 | 32 | 68 | 22 | 46 | 28 |
+| last60d | 2026-10-19 | 5 | 59 | 111 | 54 | 98 | 67 |
+| 90d | 2026-09-19 | 10 | 103 | 134 | 86 | 130 | 105 |
+| last180d | 2026-06-21 | 21 | 247 | 181 | 182 | 176 | 306 |
+| 360d | 2025-12-23 | 45 | 527 | 248 | 410 | 241 | 697 |
+| last720d | 2024-12-28 | 90 | 1022 | 263 | 1008 | 263 | 1258 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [github-mcp-server_2.3.0_checksums.txt](https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_2.3.0_checksums.txt) | 824 B | `other` |
-| [github-mcp-server_Darwin_arm64.tar.gz](https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Darwin_arm64.tar.gz) | 8.8 MiB | `native/darwin/arm64` |
-| [github-mcp-server_Darwin_x86_64.tar.gz](https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Darwin_x86_64.tar.gz) | 9.4 MiB | `native/darwin/x64` |
-| [github-mcp-server_Linux_arm64.tar.gz](https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Linux_arm64.tar.gz) | 8.4 MiB | `native/linux/arm64` |
-| [github-mcp-server_Linux_i386.tar.gz](https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Linux_i386.tar.gz) | 8.7 MiB | `native/linux/x86` |
-| [github-mcp-server_Linux_x86_64.tar.gz](https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Linux_x86_64.tar.gz) | 9.2 MiB | `native/linux/x64` |
-| [github-mcp-server_Windows_arm64.zip](https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_arm64.zip) | 8.5 MiB | `native/win/arm64` |
-| [github-mcp-server_Windows_i386.zip](https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_i386.zip) | 9.1 MiB | `native/win/x64` |
-| [github-mcp-server_Windows_x86_64.zip](https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_x86_64.zip) | 9.4 MiB | `native/win/x64` |
+| [github-mcp-server_2.4.1_checksums.txt](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_2.4.1_checksums.txt) | 824 B | `other` |
+| [github-mcp-server_Darwin_arm64.tar.gz](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Darwin_arm64.tar.gz) | 9.0 MiB | `native/darwin/arm64` |
+| [github-mcp-server_Darwin_x86_64.tar.gz](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Darwin_x86_64.tar.gz) | 9.6 MiB | `native/darwin/x64` |
+| [github-mcp-server_Linux_arm64.tar.gz](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Linux_arm64.tar.gz) | 8.5 MiB | `native/linux/arm64` |
+| [github-mcp-server_Linux_i386.tar.gz](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Linux_i386.tar.gz) | 8.9 MiB | `native/linux/x86` |
+| [github-mcp-server_Linux_x86_64.tar.gz](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Linux_x86_64.tar.gz) | 9.4 MiB | `native/linux/x64` |
+| [github-mcp-server_Windows_arm64.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Windows_arm64.zip) | 8.6 MiB | `native/win/arm64` |
+| [github-mcp-server_Windows_i386.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Windows_i386.zip) | 9.3 MiB | `native/win/x64` |
+| [github-mcp-server_Windows_x86_64.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Windows_x86_64.zip) | 9.6 MiB | `native/win/x64` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/github-mcp-server) 上共有 **16** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**11** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.4.1` | ✅ latest |
+| Nix unstable | `1.14.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.3.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -77,4 +87,4 @@ github-mcp-server 的安装元数据由 [x-cmd/install](https://github.com/x-cmd
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T06:40:34Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:35:27Z._
