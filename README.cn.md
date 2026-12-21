@@ -14,11 +14,11 @@ x install github-mcp-server
 
 ## 代码洞察
 
-合计: **144,768** 行代码（覆盖前 5 种语言、共 **384** 个文件）。
+合计: **144,959** 行代码（覆盖前 5 种语言、共 **385** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 135,987 | 7,806 | 13,299 | 351 |
+| Go | 136,178 | 7,814 | 13,315 | 352 |
 | Tsx | 4,148 | 114 | 290 | 7 |
 | Json | 3,454 | 0 | 0 | 8 |
 | Bash | 598 | 179 | 161 | 11 |
@@ -32,27 +32,27 @@ x install github-mcp-server
 ## 发布
 
 - **最新版本**: `v2.4.1` (2026-12-17)
-- **最近提交**: 2026-12-19
+- **最近提交**: 2026-12-20
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 35,414 · **Fork**: 5,584 · **开放 issue**: 1,281 · **贡献者**: 399
+- **Star**: 35,440 · **Fork**: 5,596 · **开放 issue**: 1,284 · **贡献者**: 401
 
 ## 累计统计
 
-- **发布数**: 90 · **已合并 PR**: 1028 · **开放 PR**: 274 · **已关闭 issue**: 1012 · **开放 issue**: 269 · **提交数**: 1263
+- **发布数**: 90 · **已合并 PR**: 1031 · **开放 PR**: 277 · **已关闭 issue**: 1016 · **开放 issue**: 268 · **提交数**: 1266
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 28 | 74 | 26 | 50 | 33 |
-| last60d | 2026-10-21 | 5 | 62 | 121 | 57 | 102 | 72 |
-| 90d | 2026-09-21 | 10 | 108 | 142 | 90 | 135 | 110 |
-| last180d | 2026-06-23 | 21 | 247 | 191 | 179 | 182 | 311 |
-| 360d | 2025-12-25 | 45 | 530 | 258 | 413 | 245 | 702 |
-| last720d | 2024-12-30 | 90 | 1027 | 273 | 1012 | 269 | 1263 |
+| 30d | 2026-11-21 | 2 | 31 | 75 | 28 | 48 | 31 |
+| last60d | 2026-10-22 | 4 | 62 | 125 | 59 | 100 | 73 |
+| 90d | 2026-09-22 | 10 | 110 | 146 | 92 | 133 | 113 |
+| last180d | 2026-06-24 | 21 | 247 | 193 | 183 | 180 | 299 |
+| 360d | 2025-12-26 | 45 | 533 | 261 | 416 | 244 | 696 |
+| last720d | 2024-12-31 | 90 | 1030 | 276 | 1016 | 268 | 1266 |
 
 ## Release 资产
 
@@ -68,6 +68,16 @@ x install github-mcp-server
 | [github-mcp-server_Windows_i386.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Windows_i386.zip) | 9.3 MiB | `native/win/x64` |
 | [github-mcp-server_Windows_x86_64.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Windows_x86_64.zip) | 9.6 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/github-mcp-server) 上共有 **16** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.4.1` | ✅ latest |
+| Nix unstable | `1.14.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.3.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 github-mcp-server 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `github-mcp-server` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +87,4 @@ github-mcp-server 的安装元数据由 [x-cmd/install](https://github.com/x-cmd
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:16:32Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:52:18Z._
