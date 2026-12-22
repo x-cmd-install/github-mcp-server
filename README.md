@@ -14,11 +14,11 @@ x install github-mcp-server
 
 ## Code insight
 
-Total: **144,959** lines of code across **385** files in the top 5 languages.
+Total: **145,550** lines of code across **386** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 136,178 | 7,814 | 13,315 | 352 |
+| Go | 136,769 | 7,829 | 13,344 | 353 |
 | Tsx | 4,148 | 114 | 290 | 7 |
 | Json | 3,454 | 0 | 0 | 8 |
 | Bash | 598 | 179 | 161 | 11 |
@@ -32,27 +32,27 @@ Total: **144,959** lines of code across **385** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.4.1` (2026-12-17)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-22
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 35,440 · **Forks**: 5,596 · **Open issues**: 1,284 · **Contributors**: 401
+- **Stars**: 35,464 · **Forks**: 5,603 · **Open issues**: 1,298 · **Contributors**: 402
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 1031 · **Open PRs**: 277 · **Closed issues**: 1016 · **Open issues**: 268 · **Commits**: 1266
+- **Releases**: 90 · **Merged PRs**: 1035 · **Open PRs**: 281 · **Closed issues**: 1021 · **Open issues**: 277 · **Commits**: 1270
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 31 | 75 | 28 | 48 | 31 |
-| last60d | 2026-10-22 | 4 | 62 | 125 | 59 | 100 | 73 |
-| 90d | 2026-09-22 | 10 | 110 | 146 | 92 | 133 | 113 |
-| last180d | 2026-06-24 | 21 | 247 | 193 | 183 | 180 | 299 |
-| 360d | 2025-12-26 | 45 | 533 | 261 | 416 | 244 | 696 |
-| last720d | 2024-12-31 | 90 | 1030 | 276 | 1016 | 268 | 1266 |
+| 30d | 2026-11-22 | 2 | 35 | 80 | 33 | 55 | 35 |
+| last60d | 2026-10-23 | 4 | 65 | 131 | 58 | 107 | 77 |
+| 90d | 2026-09-23 | 10 | 114 | 153 | 97 | 142 | 117 |
+| last180d | 2026-06-25 | 21 | 247 | 199 | 188 | 189 | 303 |
+| 360d | 2025-12-27 | 45 | 537 | 268 | 421 | 253 | 700 |
+| last720d | 2025-01-01 | 90 | 1034 | 280 | 1021 | 277 | 1270 |
 
 ## Release assets
 
@@ -68,16 +68,6 @@ Total: **144,959** lines of code across **385** files in the top 5 languages.
 | [github-mcp-server_Windows_i386.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Windows_i386.zip) | 9.3 MiB | `native/win/x64` |
 | [github-mcp-server_Windows_x86_64.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.1/github-mcp-server_Windows_x86_64.zip) | 9.6 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/github-mcp-server). **6** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.4.1` | ✅ latest |
-| Nix unstable | `1.14.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.3.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for github-mcp-server lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `github-mcp-server` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +77,4 @@ Install metadata for github-mcp-server lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:52:18Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:23:10Z._
