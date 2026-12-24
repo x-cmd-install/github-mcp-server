@@ -14,15 +14,15 @@ x install github-mcp-server
 
 ## Code insight
 
-Total: **148,206** lines of code across **392** files in the top 5 languages.
+Total: **148,915** lines of code across **394** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 139,425 | 7,895 | 13,582 | 359 |
-| Tsx | 4,148 | 114 | 290 | 7 |
+| Go | 140,067 | 7,882 | 13,580 | 359 |
+| Tsx | 4,153 | 114 | 290 | 7 |
 | Json | 3,454 | 0 | 0 | 8 |
 | Bash | 598 | 179 | 161 | 11 |
-| TypeScript | 324 | 45 | 33 | 7 |
+| TypeScript | 386 | 43 | 38 | 9 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **148,206** lines of code across **392** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.4.2` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 35,491 · **Forks**: 5,610 · **Open issues**: 1,299 · **Contributors**: 404
+- **Stars**: 35,509 · **Forks**: 5,620 · **Open issues**: 1,302 · **Contributors**: 407
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 1048 · **Open PRs**: 274 · **Closed issues**: 1026 · **Open issues**: 273 · **Commits**: 1283
+- **Releases**: 91 · **Merged PRs**: 1058 · **Open PRs**: 282 · **Closed issues**: 1026 · **Open issues**: 276 · **Commits**: 1290
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 47 | 76 | 36 | 51 | 48 |
-| last60d | 2026-10-24 | 5 | 78 | 126 | 61 | 103 | 90 |
-| 90d | 2026-09-24 | 11 | 127 | 146 | 101 | 139 | 130 |
-| last180d | 2026-06-26 | 22 | 256 | 194 | 190 | 185 | 316 |
-| 360d | 2025-12-28 | 46 | 549 | 263 | 425 | 248 | 713 |
-| last720d | 2025-01-02 | 91 | 1047 | 273 | 1026 | 273 | 1283 |
+| 30d | 2026-11-24 | 3 | 54 | 84 | 35 | 53 | 55 |
+| last60d | 2026-10-25 | 5 | 86 | 135 | 61 | 105 | 97 |
+| 90d | 2026-09-25 | 11 | 135 | 155 | 101 | 142 | 137 |
+| last180d | 2026-06-27 | 22 | 264 | 202 | 190 | 188 | 323 |
+| 360d | 2025-12-29 | 46 | 558 | 271 | 425 | 251 | 720 |
+| last720d | 2025-01-03 | 91 | 1057 | 281 | 1026 | 276 | 1290 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for github-mcp-server lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:20:13Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:21:17Z._
