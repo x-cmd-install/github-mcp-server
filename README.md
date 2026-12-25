@@ -37,22 +37,22 @@ Total: **148,915** lines of code across **394** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 35,509 · **Forks**: 5,620 · **Open issues**: 1,302 · **Contributors**: 407
+- **Stars**: 35,532 · **Forks**: 5,629 · **Open issues**: 1,304 · **Contributors**: 407
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 1058 · **Open PRs**: 282 · **Closed issues**: 1026 · **Open issues**: 276 · **Commits**: 1290
+- **Releases**: 91 · **Merged PRs**: 1065 · **Open PRs**: 280 · **Closed issues**: 1032 · **Open issues**: 272 · **Commits**: 1290
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 54 | 84 | 35 | 53 | 55 |
-| last60d | 2026-10-25 | 5 | 86 | 135 | 61 | 105 | 97 |
-| 90d | 2026-09-25 | 11 | 135 | 155 | 101 | 142 | 137 |
-| last180d | 2026-06-27 | 22 | 264 | 202 | 190 | 188 | 323 |
-| 360d | 2025-12-29 | 46 | 558 | 271 | 425 | 251 | 720 |
-| last720d | 2025-01-03 | 91 | 1057 | 281 | 1026 | 276 | 1290 |
+| 30d | 2026-11-25 | 2 | 61 | 81 | 34 | 52 | 55 |
+| last60d | 2026-10-26 | 5 | 93 | 132 | 60 | 105 | 97 |
+| 90d | 2026-09-26 | 11 | 142 | 153 | 102 | 143 | 137 |
+| last180d | 2026-06-28 | 21 | 270 | 199 | 190 | 189 | 323 |
+| 360d | 2025-12-30 | 46 | 563 | 268 | 425 | 252 | 720 |
+| last720d | 2025-01-04 | 91 | 1064 | 279 | 1032 | 272 | 1290 |
 
 ## Release assets
 
@@ -68,6 +68,16 @@ Total: **148,915** lines of code across **394** files in the top 5 languages.
 | [github-mcp-server_Windows_i386.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.2/github-mcp-server_Windows_i386.zip) | 9.3 MiB | `native/win/x64` |
 | [github-mcp-server_Windows_x86_64.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.2/github-mcp-server_Windows_x86_64.zip) | 9.6 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **18** distros on [repology.org](https://repology.org/project/github-mcp-server). **4** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.4.2` | ✅ latest |
+| Nix unstable | `1.14.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.4.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for github-mcp-server lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `github-mcp-server` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +87,4 @@ Install metadata for github-mcp-server lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:21:17Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:23:57Z._

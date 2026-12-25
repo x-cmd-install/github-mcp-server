@@ -37,22 +37,22 @@ x install github-mcp-server
 
 ## 流行度
 
-- **Star**: 35,509 · **Fork**: 5,620 · **开放 issue**: 1,302 · **贡献者**: 407
+- **Star**: 35,532 · **Fork**: 5,629 · **开放 issue**: 1,304 · **贡献者**: 407
 
 ## 累计统计
 
-- **发布数**: 91 · **已合并 PR**: 1058 · **开放 PR**: 282 · **已关闭 issue**: 1026 · **开放 issue**: 276 · **提交数**: 1290
+- **发布数**: 91 · **已合并 PR**: 1065 · **开放 PR**: 280 · **已关闭 issue**: 1032 · **开放 issue**: 272 · **提交数**: 1290
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 54 | 84 | 35 | 53 | 55 |
-| last60d | 2026-10-25 | 5 | 86 | 135 | 61 | 105 | 97 |
-| 90d | 2026-09-25 | 11 | 135 | 155 | 101 | 142 | 137 |
-| last180d | 2026-06-27 | 22 | 264 | 202 | 190 | 188 | 323 |
-| 360d | 2025-12-29 | 46 | 558 | 271 | 425 | 251 | 720 |
-| last720d | 2025-01-03 | 91 | 1057 | 281 | 1026 | 276 | 1290 |
+| 30d | 2026-11-25 | 2 | 61 | 81 | 34 | 52 | 55 |
+| last60d | 2026-10-26 | 5 | 93 | 132 | 60 | 105 | 97 |
+| 90d | 2026-09-26 | 11 | 142 | 153 | 102 | 143 | 137 |
+| last180d | 2026-06-28 | 21 | 270 | 199 | 190 | 189 | 323 |
+| 360d | 2025-12-30 | 46 | 563 | 268 | 425 | 252 | 720 |
+| last720d | 2025-01-04 | 91 | 1064 | 279 | 1032 | 272 | 1290 |
 
 ## Release 资产
 
@@ -68,6 +68,16 @@ x install github-mcp-server
 | [github-mcp-server_Windows_i386.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.2/github-mcp-server_Windows_i386.zip) | 9.3 MiB | `native/win/x64` |
 | [github-mcp-server_Windows_x86_64.zip](https://github.com/github/github-mcp-server/releases/download/v2.4.2/github-mcp-server_Windows_x86_64.zip) | 9.6 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/github-mcp-server) 上共有 **18** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.4.2` | ✅ latest |
+| Nix unstable | `1.14.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.4.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 github-mcp-server 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `github-mcp-server` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +87,4 @@ github-mcp-server 的安装元数据由 [x-cmd/install](https://github.com/x-cmd
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:21:18Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:23:58Z._
